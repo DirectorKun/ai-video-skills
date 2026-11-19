@@ -21,7 +21,7 @@
 | **二、让平台的 AI 帮你装** | 不想碰命令行 | 把下面的一段话发给平台里的 AI |
 | **三、界面上传** | 平台有 Skills 页面 | 下载 `ai-video-sop.zip` 后在页面上传 |
 
-仓库地址：`https://github.com/likunru-oss/ai-video-skills`，通用版 skill 在 `universal/ai-video-sop/`。
+仓库地址：`https://github.com/DirectorKun/ai-video-skills`，通用版 skill 在 `universal/ai-video-sop/`。
 
 ---
 
@@ -32,7 +32,7 @@
 macOS / Linux：
 
 ```bash
-git clone https://github.com/likunru-oss/ai-video-skills.git
+git clone https://github.com/DirectorKun/ai-video-skills.git
 ```
 
 ```bash
@@ -42,7 +42,7 @@ mkdir -p ~/.workbuddy/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.
 Windows（PowerShell）：
 
 ```powershell
-git clone https://github.com/likunru-oss/ai-video-skills.git
+git clone https://github.com/DirectorKun/ai-video-skills.git
 ```
 
 ```powershell
@@ -53,7 +53,7 @@ New-Item -ItemType Directory -Force "$env:APPDATA\WorkBuddy\skills" | Out-Null; 
 
 在 WorkBuddy 的对话里发这段话：
 
-> 帮我安装一个技能：从 https://github.com/likunru-oss/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹（包括 SKILL.md 和 references 文件夹里的全部文件），放到你的技能目录（macOS / Linux 是 `~/.workbuddy/skills/ai-video-sop/`，Windows 是 `%APPDATA%\WorkBuddy\skills\ai-video-sop\`）。装好后列出文件夹里的文件，确认 SKILL.md 在最外层。
+> 帮我安装一个技能：从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹（包括 SKILL.md 和 references 文件夹里的全部文件），放到你的技能目录（macOS / Linux 是 `~/.workbuddy/skills/ai-video-sop/`，Windows 是 `%APPDATA%\WorkBuddy\skills\ai-video-sop\`）。装好后列出文件夹里的文件，确认 SKILL.md 在最外层。
 
 **方式三：界面上传**
 1. 下载本仓库里的 `universal/ai-video-sop.zip`。
@@ -104,7 +104,7 @@ ChatGPT 会用它自带的建技能工具处理，按提示确认安装即可。
 **方式一：命令行**
 
 ```bash
-git clone https://github.com/likunru-oss/ai-video-skills.git
+git clone https://github.com/DirectorKun/ai-video-skills.git
 ```
 
 ```bash
@@ -115,7 +115,7 @@ mkdir -p ~/.codex/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.code
 
 在 Codex 里发：
 
-> $skill-installer 从 https://github.com/likunru-oss/ai-video-skills/tree/main/universal/ai-video-sop 安装 ai-video-sop
+> $skill-installer 从 https://github.com/DirectorKun/ai-video-skills/tree/main/universal/ai-video-sop 安装 ai-video-sop
 
 装完新开一个会话；看不到时重启 Codex。
 
@@ -125,7 +125,7 @@ mkdir -p ~/.codex/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.code
 
 Cursor 等支持 Agent Skills 标准的工具，用同样的两种方法：
 - **命令行：** 把 `universal/ai-video-sop` 文件夹复制到该工具的 skills 目录（看它的文档）。
-- **让 AI 帮你装：** 发"从 https://github.com/likunru-oss/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹，安装到你的技能目录，装好后列出文件确认"。
+- **让 AI 帮你装：** 发"从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹，安装到你的技能目录，装好后列出文件确认"。
 
 ## 不支持 Skills 的平台
 

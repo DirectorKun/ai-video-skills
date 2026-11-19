@@ -96,17 +96,17 @@
 其他平台（WorkBuddy、ChatGPT、Codex 等）同样支持"命令行"和"让平台的 AI 帮你装"两种方式，命令和要发的话见 [universal/README.md](universal/README.md)。例如 WorkBuddy：
 
 ```bash
-git clone https://github.com/likunru-oss/ai-video-skills.git && mkdir -p ~/.workbuddy/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.workbuddy/skills/
+git clone https://github.com/DirectorKun/ai-video-skills.git && mkdir -p ~/.workbuddy/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.workbuddy/skills/
 ```
 
 或者在 WorkBuddy 对话里说：
 
-> 帮我安装一个技能：从 https://github.com/likunru-oss/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹，放到你的技能目录，装好后列出文件确认。
+> 帮我安装一个技能：从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹，放到你的技能目录，装好后列出文件确认。
 
 **方法一：用命令行**
 
 ```bash
-git clone https://github.com/likunru-oss/ai-video-skills.git
+git clone https://github.com/DirectorKun/ai-video-skills.git
 ```
 
 ```bash
@@ -117,7 +117,7 @@ mkdir -p ~/.claude/skills && cp -R ai-video-skills/skills/* ~/.claude/skills/
 
 在 Claude Code 里说：
 
-> 把 https://github.com/likunru-oss/ai-video-skills 里 skills 文件夹下的两个 skill 安装到 ~/.claude/skills/
+> 把 https://github.com/DirectorKun/ai-video-skills 里 skills 文件夹下的两个 skill 安装到 ~/.claude/skills/
 
 装好后重新打开 Claude Code，输入 `/` 能看到 `ai-video-sop` 和 `character-sheet` 就说明成功了。
 
