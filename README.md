@@ -93,13 +93,13 @@
 
 ## 安装（Claude Code）
 
-其他平台（WorkBuddy、ChatGPT、Codex 等）同样支持"命令行"和"让平台的 AI 帮你装"两种方式，命令和要发的话见 [universal/README.md](universal/README.md)。例如 WorkBuddy：
+其他平台（WorkBuddy、ChatGPT、Codex 等）同样支持"命令行"和"让平台的 AI 帮你装"两种方式，命令和要发的话见 [universal/README.md](universal/README.md)。
 
 ```bash
-git clone https://github.com/DirectorKun/ai-video-skills.git && mkdir -p ~/.workbuddy/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.workbuddy/skills/
+npx skills add DirectorKun/ai-video-skills
 ```
 
-或者在 WorkBuddy 对话里说：
+或者直接在 AI 对话里说：
 
 > 帮我安装一个技能：从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹，放到你的技能目录，装好后列出文件确认。
 
