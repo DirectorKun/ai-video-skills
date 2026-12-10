@@ -1,15 +1,15 @@
-# 通用版 · 在 ChatGPT、WorkBuddy 等平台使用
+# 通用版 · 在 Antigravity、ChatGPT 使用
 
 这里是 AI 视频制作 SOP 的**通用版**，内容和 Claude Code 版完全一样，只是去掉了 Claude 专用的路径和工具名，并把人物三视图模板合并进来，变成**一个独立的 skill**，不依赖别的 skill。
 
-它遵循 **Agent Skills 开放标准**（一个 `SKILL.md` + `references/` 文件夹），支持这个标准的平台都能直接装。
+> **平台推荐：** 本 skill 对长文本理解、影视分镜逻辑和物理细节约束要求很高，**仅推荐在 Claude（Claude Code）、ChatGPT、Antigravity 三个平台安装使用**，需要文字能力强大的大语言模型（LLM）作为支撑。
 
 | 文件 | 给谁用 |
 |---|---|
-| `ai-video-sop.zip` | 支持 Skills 的平台：直接上传，或者发给平台的 AI 让它安装（ChatGPT Skills、WorkBuddy 等） |
-| `ai-video-sop/` | 同上，解压后的文件夹，适合用命令行复制到平台的 skills 目录 |
-| `gpt/` | 做 ChatGPT 自定义 GPT：`instructions.md` 粘贴到"指令"，`knowledge/` 里 11 个文件上传到"知识" |
-| `single-file/ai-video-sop-完整版.md` | 其他平台（豆包、Kimi、Gemini Gems、各种"项目 / 知识库"功能）：整个文件上传为知识文件，或粘贴进系统提示词 |
+| `ai-video-sop/` | **Antigravity**：用 `npx skills add` 或命令行复制到技能目录，也可直接让 AI 帮你装 |
+| `ai-video-sop.zip` | **ChatGPT Skills**：直接上传，或发给 ChatGPT 让它安装 |
+| `gpt/` | **ChatGPT 自定义 GPT**：`instructions.md` 粘贴到"指令"，`knowledge/` 里 11 个文件上传到"知识" |
+| `single-file/ai-video-sop-完整版.md` | 需要单文件知识库导入时的备份版本 |
 
 ---
 
@@ -25,50 +25,33 @@
 
 ---
 
-## WorkBuddy
+## Antigravity
 
-**方式一：命令行**
-
-macOS / Linux：
+**方式一：通用命令行（推荐）**
 
 ```bash
-git clone https://github.com/DirectorKun/ai-video-skills.git
+npx skills add DirectorKun/ai-video-skills
 ```
+
+或手动克隆到 Antigravity 技能目录（macOS / Linux）：
 
 ```bash
-mkdir -p ~/.workbuddy/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.workbuddy/skills/
+git clone https://github.com/DirectorKun/ai-video-skills.git && mkdir -p ~/.gemini/config/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.gemini/config/skills/
 ```
 
-Windows（PowerShell）：
+**方式二：让 Antigravity 帮你装**
 
-```powershell
-git clone https://github.com/DirectorKun/ai-video-skills.git
-```
+在 Antigravity 对话里发这段话：
 
-```powershell
-New-Item -ItemType Directory -Force "$env:APPDATA\WorkBuddy\skills" | Out-Null; Copy-Item -Recurse ai-video-skills\universal\ai-video-sop "$env:APPDATA\WorkBuddy\skills\"
-```
+> 帮我安装一个技能：从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹（包括 SKILL.md 和 references 文件夹里的全部文件），放到你的技能目录（`~/.gemini/config/skills/ai-video-sop/`）。装好后列出文件夹里的文件，确认 SKILL.md 在最外层。
 
-**方式二：让 WorkBuddy 帮你装**
-
-在 WorkBuddy 的对话里发这段话：
-
-> 帮我安装一个技能：从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹（包括 SKILL.md 和 references 文件夹里的全部文件），放到你的技能目录（macOS / Linux 是 `~/.workbuddy/skills/ai-video-sop/`，Windows 是 `%APPDATA%\WorkBuddy\skills\ai-video-sop\`）。装好后列出文件夹里的文件，确认 SKILL.md 在最外层。
-
-**方式三：界面上传**
-1. 下载本仓库里的 `universal/ai-video-sop.zip`。
-2. 打开 WorkBuddy 的 Skills（技能）页面 → 添加技能 → 上传技能，选这个压缩包（或解压后的 `ai-video-sop` 文件夹）。
-3. 上传前可以预览内容，确认后导入。
-
-装完以后：旧对话不会加载新技能，新开一个对话（或者发 `/reload-skills`、重启 WorkBuddy）。技能列表里出现 `ai-video-sop` 就成功了；看不到时，检查文件夹路径，以及 `SKILL.md` 是否在 `ai-video-sop` 文件夹最外层。
-
-> WorkBuddy 的菜单名称和目录可能随版本变化，以应用内界面和官方文档为准。
+装完新开一个对话即可自动识别并触发 `ai-video-sop`。
 
 ---
 
 ## ChatGPT
 
-ChatGPT 网页版没有命令行，所以只有"让 AI 帮你装"和"界面上传"两种；需要你的套餐已开通 Skills 功能。想在终端里装，用下面的 Codex。
+ChatGPT 网页版支持"让 AI 帮你装"、"界面上传"以及"自定义 GPT"三种方式（前两种需要套餐已开通 Skills 功能）。
 
 **方式二：让 ChatGPT 帮你装**
 1. 下载 `universal/ai-video-sop.zip`。
@@ -96,42 +79,6 @@ ChatGPT 会用它自带的建技能工具处理，按提示确认安装即可。
    - 把这段脚本改成 Seedance 2.5 全能参考的视频提示词。
 
 > 自定义 GPT 只能在网页上手动建，ChatGPT 不能替你创建 GPT。
-
----
-
-## Codex（OpenAI 的命令行 / IDE 工具）
-
-**方式一：命令行**
-
-```bash
-git clone https://github.com/DirectorKun/ai-video-skills.git
-```
-
-```bash
-mkdir -p ~/.codex/skills && cp -R ai-video-skills/universal/ai-video-sop ~/.codex/skills/
-```
-
-**方式二：让 Codex 帮你装**
-
-在 Codex 里发：
-
-> $skill-installer 从 https://github.com/DirectorKun/ai-video-skills/tree/main/universal/ai-video-sop 安装 ai-video-sop
-
-装完新开一个会话；看不到时重启 Codex。
-
----
-
-## 其他支持 Agent Skills 的工具
-
-Cursor 等支持 Agent Skills 标准的工具，用同样的两种方法：
-- **命令行：** 把 `universal/ai-video-sop` 文件夹复制到该工具的 skills 目录（看它的文档）。
-- **让 AI 帮你装：** 发"从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹，安装到你的技能目录，装好后列出文件确认"。
-
-## 不支持 Skills 的平台
-
-把 `single-file/ai-video-sop-完整版.md` 作为知识文件上传到"项目 / 知识库 / 智能体"，再在说明里写一句：
-
-> 按知识库里《AI 视频制作 SOP · 单文件完整版》的流程和规则工作，默认用中文回答。
 
 ---
 

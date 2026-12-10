@@ -1,16 +1,17 @@
 # AI Video Skills · AI 视频制作 SOP
 
-一套 AI 视频制作 skill（技能包），支持 [Claude Code](https://claude.com/claude-code)、ChatGPT、WorkBuddy 等平台：把任何故事、剧本或一句想法，变成一整套**可以直接执行**的 AI 视频制作包——人物和场景的出图提示词、[Seedance 2.5](https://seed.bytedance.com/) 全能参考模式的视频提示词、剪映操作清单和上线前对照清单。
+一套 AI 视频制作 skill（技能包），把任何故事、剧本或一句想法，变成一整套**可以直接执行**的 AI 视频制作包——人物和场景的出图提示词、[Seedance 2.5](https://seed.bytedance.com/) 全能参考模式的视频提示词、剪映操作清单和上线前对照清单。
 
-> An Agent Skills pack (Claude Code, ChatGPT, WorkBuddy and more) that turns any story or one-line idea into a ready-to-shoot AI video production package (Chinese-first).
-> （一套遵循 Agent Skills 标准的技能包，可用于 Claude Code、ChatGPT、WorkBuddy 等平台，把任何故事或一句想法变成可以直接开拍的 AI 视频制作包，以中文为主。）
+> **平台推荐：** 仅推荐在 **Claude（Claude Code）、ChatGPT、Antigravity** 三个平台安装使用。本 skill 包含大量影视分镜、物理细节与长指令约束，**需要文字能力强大的大语言模型（LLM）作为支撑**，才能稳定输出高质量制作包。
 
-| 平台 | 用哪个 |
+> An Agent Skills pack (recommended for Claude, ChatGPT, and Antigravity — requires a strong LLM) that turns any story or one-line idea into a ready-to-shoot AI video production package (Chinese-first).
+> （一套遵循 Agent Skills 标准的技能包，推荐用于 Claude、ChatGPT、Antigravity，需要文字能力强大的大语言模型作为支撑，把任何故事或一句想法变成可以直接开拍的 AI 视频制作包，以中文为主。）
+
+| 推荐平台 | 用哪个 |
 |---|---|
-| Claude Code | `skills/` 文件夹，安装方法见下面"安装" |
-| ChatGPT、WorkBuddy 等支持 Skills 的平台 | `universal/ai-video-sop.zip`，说明见 [universal/README.md](universal/README.md) |
-| ChatGPT 自定义 GPT | `universal/gpt/`，说明见 [universal/README.md](universal/README.md) |
-| 其他平台（豆包、Kimi、Gemini 等的项目 / 知识库） | `universal/single-file/ai-video-sop-完整版.md` |
+| **Claude（Claude Code）** | `skills/` 文件夹，安装方法见下面"安装" |
+| **Antigravity** | `npx skills add` 或 `universal/ai-video-sop/`，说明见 [universal/README.md](universal/README.md) |
+| **ChatGPT** | `universal/ai-video-sop.zip`（Skills）或 `universal/gpt/`（自定义 GPT），说明见 [universal/README.md](universal/README.md) |
 
 ---
 
@@ -84,16 +85,18 @@
 
 | 工具 | 用途 |
 |---|---|
-| [Claude Code](https://claude.com/claude-code)、ChatGPT、WorkBuddy 等任一平台 | 运行 skill，生成制作包 |
+| [Claude（Claude Code）](https://claude.com/claude-code)、ChatGPT、Antigravity 任一平台 | 运行 skill，生成制作包（需文字能力强大的 LLM 支撑） |
 | Nano Banana Pro（Gemini 图像模型） | 出人物三视图、车辆、道具、场景、字卡等资产图 |
 | Seedance 2.5 全能参考模式（即梦 / 火山引擎等入口） | 生成视频 |
 | 剪映 / CapCut | 按操作清单完成剪辑 |
 
 ---
 
-## 安装（Claude Code）
+## 安装（仅推荐 Claude、ChatGPT、Antigravity）
 
-其他平台（WorkBuddy、ChatGPT、Codex 等）同样支持"命令行"和"让平台的 AI 帮你装"两种方式，命令和要发的话见 [universal/README.md](universal/README.md)。
+> 本 skill 对长文本理解、分镜逻辑和细节约束要求很高，**仅推荐在 Claude、ChatGPT、Antigravity 三个平台安装使用**，需要文字能力强大的大语言模型（LLM）作为支撑。ChatGPT 与 Antigravity 的详细步骤见 [universal/README.md](universal/README.md)。
+
+**通用命令行安装（Claude Code / Antigravity 等支持 Agent Skills CLI 的平台）：**
 
 ```bash
 npx skills add DirectorKun/ai-video-skills
@@ -102,6 +105,8 @@ npx skills add DirectorKun/ai-video-skills
 或者直接在 AI 对话里说：
 
 > 帮我安装一个技能：从 https://github.com/DirectorKun/ai-video-skills 下载 `universal/ai-video-sop` 整个文件夹，放到你的技能目录，装好后列出文件确认。
+
+**Claude Code 手动安装：**
 
 **方法一：用命令行**
 
@@ -194,7 +199,7 @@ ai-video-skills/
     └── character-sheet/
         ├── SKILL.md                         人物三视图模板
         └── references/examples.md           8 个人物示例
-universal/                                   通用版（ChatGPT、WorkBuddy 等）
+universal/                                   通用版（ChatGPT、Antigravity）
 ├── README.md                                各平台安装说明
 ├── ai-video-sop.zip                         标准 skill 压缩包，直接上传
 ├── ai-video-sop/                            解压后的同一个 skill（人物三视图已合并进来）
