@@ -234,6 +234,10 @@ universal/                                   通用版（ChatGPT、Antigravity�
 
 ## 许可证
 
-本仓库的提示词模板、说明文档和示例以 [Apache License 2.0](LICENSE) 发布：可以自由使用、修改和商用，转载或分发时请保留许可证和署名。
+本项目中 DirectorKun 有权授权的内容采用 [CC BY-NC-SA 4.0](LICENSE)。非商业分享须署名，注明所作修改，分享改编版须按相同或兼容许可发布。
+
+**个人及合计不超过 5 人的企业可免费商用**，须遵守[小团队商用授权](COMMERCIAL.md)的署名和相同方式共享条件。企业与关联公司合计超过 5 人，商用前须另获书面许可。第三方材料、依赖和商标不在授权范围内。
+
+本次变更不撤回[变更前版本](https://github.com/DirectorKun/ai-video-skills/tree/42277f0e9abefe11ae49d689775d90e175f9a029)及更早版本已授予的 Apache 2.0 权利。新条款仅适用于本次及后续版本中有权按新条款授权的内容。
 
 用这些提示词在 Nano Banana Pro、Seedance 等工具里生成的图片和视频，能否商用以各工具自己的服务条款为准。
