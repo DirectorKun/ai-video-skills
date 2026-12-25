@@ -2,6 +2,8 @@
 
 一套 AI 视频制作 skill（技能包），把任何故事、剧本或一句想法，变成一整套**可以直接执行**的 AI 视频制作包——人物和场景的出图提示词、[Seedance 2.5](https://seed.bytedance.com/) 全能参考模式的视频提示词、剪映操作清单和上线前对照清单。
 
+> **做剧情短片，选哪个？** 想先把人物动机、眼神和镜头节奏打磨好，可以用 [AI 电影（ai-film）](https://github.com/DirectorKun/ai-film)。它在剧本完成后先确认风格，再做分镜，用自然语言讲戏。要把广告、品牌片或短片整理成可执行的制作包，继续用这里的 **AI 视频 SOP**，按九段式写视频提示词，配齐资产、生成分组和剪辑清单。
+
 > **平台推荐：** 仅推荐在 **Claude（Claude Code）、ChatGPT、Antigravity** 三个平台安装使用。本 skill 包含大量影视分镜、物理细节与长指令约束，**需要文字能力强大的大语言模型（LLM）作为支撑**，才能稳定输出高质量制作包。
 
 > An Agent Skills pack (recommended for Claude, ChatGPT, and Antigravity — requires a strong LLM) that turns any story or one-line idea into a ready-to-shoot AI video production package (Chinese-first).
